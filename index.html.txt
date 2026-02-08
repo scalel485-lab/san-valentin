@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>💘 Tengo algo que preguntarte</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(135deg, #ff758c, #ff7eb3);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: Arial, sans-serif;
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      text-align: center;
+      width: 90%;
+      max-width: 400px;
+      box-shadow: 0 10px 25px rgba(0,0,0,.2);
+    }
+
+    h1 {
+      color: #ff4d6d;
+    }
+
+    button {
+      padding: 12px 20px;
+      margin: 10px;
+      font-size: 16px;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+    }
+
+    #yes {
+      background-color: #38b000;
+      color: white;
+    }
+
+    #no {
+      background-color: #d00000;
+      color: white;
+      position: absolute;
+    }
+
+    #msg {
+      margin-top: 20px;
+      font-size: 18px;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>💖 Oye… 💖</h1>
+    <p>Hay algo importante que quiero preguntarte</p>
+    <h2>¿Quieres ser mi San Valentín? 💘</h2>
+
+    <button id="yes" onclick="acepto()">Sí 💕</button>
+    <button id="no" onmouseover="mover()">No 😅</button>
+
+    <div id="msg"></div>
+  </div>
+
+  <script>
+    function acepto() {
+      document.getElementById("msg").innerHTML =
+        "🥰 ¡Sabía que dirías que sí! 💖<br>Gracias por hacerme tan feliz 💕";
+    }
+
+    function mover() {
+      const btn = document.getElementById("no");
+      const x = Math.random() * (window.innerWidth - 100);
+      const y = Math.random() * (window.innerHeight - 50);
+      btn.style.left = x + "px";
+      btn.style.top = y + "px";
+    }
+  </script>
+
+</body>
+</html>
